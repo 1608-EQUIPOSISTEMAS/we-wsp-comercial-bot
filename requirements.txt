@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+langgraph
+langchain-openai
+pydantic
+python-dotenv
+redis[hiredis]
+httpx
+psycopg2-binary
+pytz

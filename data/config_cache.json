@@ -1,0 +1,47 @@
+{
+  "current_campaign": {
+    "nombre": "Campaña de Navidad 🎄🎅🏻",
+    "inicio": "Lunes 1 Diciembre",
+    "fin": "Martes 30 Diciembre"
+  },
+  "featured_incentive": {
+    "titulo": "Campaña de Navidad 🎄🎅🏻",
+    "descripcion": "Sorteo de 01 Canasta Premium 🧺🎄",
+    "condicion": "🔸 Además, estarás donando el 10% de tu inscripción para llevar alegría a los niños de la Comunidad de Manchay en esta Navidad ✨🌲",
+    "fecha_evento": "Lunes 22 Diciembre a las 12pm"
+  },
+  "payment_methods": {
+    "PAY_BANK_COURSE_HOLDER": {
+      "val": "WE Foundation",
+      "extra": null
+    },
+    "PAY_BANK_NO_COURSE_HOLDER": {
+      "val": "WE Foundation",
+      "extra": null
+    },
+    "PAY_COURSE_ACCOUNT": {
+      "val": "193-9914694-0-22",
+      "extra": "00219300991469402218"
+    },
+    "PAY_NO_COURSE_ACCOUNT": {
+      "val": "193-9914694-0-22",
+      "extra": "00219300991469402218"
+    },
+    "PAY_VIDEO_URL": {
+      "val": "videos/WEB.mp4",
+      "extra": null
+    },
+    "PAY_WEB_LINK": {
+      "val": "https://we-educacion.com",
+      "extra": null
+    },
+    "PAY_YAPE_NUMBER": {
+      "val": "979 493 060",
+      "extra": "WE Foundation"
+    },
+    "PAY_YAPE_QR_URL": {
+      "val": "pago/yapeprog.jpeg",
+      "extra": null
+    }
+  }
+}

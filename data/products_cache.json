@@ -1,0 +1,5456 @@
+{
+  "EX-CZ-04": {
+    "program": {
+      "program_id": 20,
+      "program_name": "PROGRAMACIÓN CON VBA MACROS EN EXCEL",
+      "version_code": "EX-CZ-04",
+      "brochure_url": "pdfs/BROCHURE PROGRAMACION CON VBA MACROS.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a Campus Virtual WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital con respaldo *Microsoft Partner*\n🔹 03 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Contenido Integrado con Chat GPT\n🔹 Garantía de Aprendizaje 100%\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/programacion-con-vba-macros-en-excel-159",
+      "presentation": "El poder está en la automatización 📊\nCon Programación en Macros aprenderás a optimizar procesos en Excel y ahorrar tiempo valioso ⏱️.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/macros.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con Macros podrás sobresalir en prácticas de áreas administrativas y financieras.",
+      "profile_professional": "💼 Buenísimo, dominar Macros es muy valorado en empresas para automatizar reportes.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Programación VBA Macros",
+        "*Programación con VBA Macros*",
+        "Programación con VBA Macros en Excel"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 470.0,
+        "precio_lista_est": 440.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 211.5,
+          "discount": 55.0,
+          "ahorro": 258.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 258.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 198.0,
+          "discount": 55.0,
+          "ahorro": 242.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 242.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 128.0,
+        "precio_lista_est": 119.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 57.6,
+          "discount": 55.0,
+          "ahorro": 70.4
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 70.4,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 53.55,
+          "discount": 55.0,
+          "ahorro": 65.45
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 65.45,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CZ-05": {
+    "program": {
+      "program_id": 59,
+      "program_name": "ROBOTIZACIÓN DE PROCESOS  CON UIPATH",
+      "version_code": "PC-CZ-05",
+      "brochure_url": "pdfs/BROCHURE ROBOTIZACIÓN DE PROCESOS CON UIPATH.pdf",
+      "benefits": "🔵 *Utilizarán UIPATH* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/robotizacion-de-procesos-con-uipath-274",
+      "presentation": "La eficiencia empresarial avanza con automatización robótica ⚙️\nCon UiPath aprenderás a robotizar procesos repetitivos y ahorrar recursos 💼.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/uipath.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con UiPath destacarás en prácticas relacionadas con innovación tecnológica.",
+      "profile_professional": "💼 Buenísimo, RPA con UiPath es muy demandado en empresas que digitalizan operaciones.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Robotización de Procesos con UiPath",
+        "Curso Robotización Procesos con RPA"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 750.0,
+        "precio_lista_est": 660.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 337.5,
+          "discount": 55.0,
+          "ahorro": 412.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 412.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 297.0,
+          "discount": 55.0,
+          "ahorro": 363.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 363.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 203.0,
+        "precio_lista_est": 179.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 91.35,
+          "discount": 55.0,
+          "ahorro": 111.65
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 111.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 80.55,
+          "discount": 55.0,
+          "ahorro": 98.45
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 98.45,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "LG-CZ-10": {
+    "program": {
+      "program_id": 47,
+      "program_name": "LEAN LOGISTICS",
+      "version_code": "LG-CZ-10",
+      "brochure_url": "pdfs/BROCHURE LEAN LOGISTICS.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes* \n\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital \n🔹 03 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Garantía de Aprendizaje 100%\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/lean-logistics-67",
+      "presentation": "La eficiencia en la cadena de suministro empieza con Lean Logistics 🔄\nAprenderás a optimizar costos, tiempos y flujos logísticos con herramientas prácticas 📦.\nAquí te comparto la info 👇🏻",
+      "presentation_url": "images/leanlogistic.jpg",
+      "profile_student": "✨ ¡Perfecto! Saber *LEAN LOGISTICS* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "📘 Buenísimo, *LEAN LOGISTICS* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Lean Logistics"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 820.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 222.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "EX-CZ-01": {
+    "program": {
+      "program_id": 17,
+      "program_name": "MICROSOFT EXCEL BÁSICO",
+      "version_code": "EX-CZ-01",
+      "brochure_url": "pdfs/BROCHURE EXCEL BÁSICO.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a Campus Virtual WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital con respaldo *Microsoft Partner*\n🔹 02 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Contenido Integrado con Chat GPT\n🔹 Garantía de Aprendizaje 100%\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/microsoft-excel-basico-221",
+      "presentation": "Todo gran profesional empieza dominando Excel Básico 📝\nEn pocas semanas aprenderás a manejar hojas de cálculo y análisis de datos de forma práctica 💼.\nAquí la información completa 👇🏻",
+      "presentation_url": "images/excelbasico.jpg",
+      "profile_student": "🎓 ¡Perfecto! Saber *EXCEL BÁSICO* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "💼 Buenísimo, *EXCEL BÁSICO* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Excel Básico",
+        "excel basico"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 400.0,
+        "precio_lista_est": 380.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 180.0,
+          "discount": 55.0,
+          "ahorro": 220.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 220.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 171.0,
+          "discount": 55.0,
+          "ahorro": 209.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 209.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 109.0,
+        "precio_lista_est": 103.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 49.05,
+          "discount": 55.0,
+          "ahorro": 59.95
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 59.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 46.35,
+          "discount": 55.0,
+          "ahorro": 56.65
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 56.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-14": {
+    "program": {
+      "program_id": 34,
+      "program_name": "IA & DEEP LEARNING",
+      "version_code": "BI-CZ-14",
+      "brochure_url": "pdfs/BROCHURE IA & DEEP LEARNING.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\r\n\r\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\r\n🔹 Material digital y grabación de clases \r\n🔹 Certificado digital con respaldo *IBM Partner*\r\n🔹 02 Cursos Online de regalo con acceso ilimitado 📚\r\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\r\n🔹 Garantía de Aprendizaje 100% \r\n\r\n🔹 *Necesitas tener conocimientos en PYTHON* 👩🏻‍💻\r\n👉🏼 ¡Te regalamos el Curso Online Certificado!\r\n👉🏼 Incluye tutorial y manual de instalación\r\n\r\n*¡Certificado Adicional!* ⭐\r\n👉🏻 Certificado *Artificial Intelligence Professional* tiene la inversión de *$50* ~(Normal $150)~\r\n_Incluye material de práctica y 2 intentos del examen_\r\n\r\n🚨 *Revisa el BROCHURE* 👇🏻",
+      "link": "https://we-educacion.com/slides/ia-deep-learning-1071#",
+      "presentation": "El futuro se diseña con Inteligencia Artificial 🚀\nCon IA & Deep Learning V2 aprenderás a crear modelos avanzados de predicción y análisis aplicados en proyectos reales 💻.\nAquí tienes la información 👇🏻",
+      "presentation_url": "images/iadeep.jpg",
+      "profile_student": "🛠️ ¡Perfecto! Saber *IA & DEEP LEARNING V2* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "⚡ Buenísimo, *IA & DEEP LEARNING V2* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "IA & Deep Learning"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 690.0,
+        "precio_lista_est": 640.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 310.5,
+          "discount": 55.0,
+          "ahorro": 379.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 379.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 288.0,
+          "discount": 55.0,
+          "ahorro": 352.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 352.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 187.0,
+        "precio_lista_est": 173.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 84.15,
+          "discount": 55.0,
+          "ahorro": 102.85
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 102.85,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 77.85,
+          "discount": 55.0,
+          "ahorro": 95.15
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 95.15,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-12": {
+    "program": {
+      "program_id": 32,
+      "program_name": "PYTHON: ANÁLISIS DE DATOS",
+      "version_code": "BI-CZ-12",
+      "brochure_url": "pdfs/BROCHURE PYTHON ANALISIS DE DATOS.pdf",
+      "benefits": "🔵 *Utilizarán Python* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/python-analisis-de-datos-259",
+      "presentation": "🔥*Muy buena elección, dominar Python te abrirá grandes oportunidades 🚀* \nAprende Python para análisis de datos y convierte información en decisiones prácticas 📊\nAhora te adjunto la información a detalle 👇🏻",
+      "presentation_url": "images/python.jpg",
+      "profile_student": "¡Perfecto!, saber Python te dará ventaja frente a otros postulantes, ya que es clave para conseguir prácticas en áreas de datos.",
+      "profile_professional": "Buenísimo, Python es de las competencias más pedidas por las empresas. Dominarlo aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Python Análisis de Datos",
+        "Python análisis de datos",
+        "curso *Python Análisis de Datos*"
+      ],
+      "editions": [
+        {
+          "start_date": "29/12/2025",
+          "end_date": "07/01/2026",
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": "Jueves 3PM - 7PM"
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 740.0,
+        "precio_lista_est": 660.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 333.0,
+          "discount": 55.0,
+          "ahorro": 407.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 407.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 297.0,
+          "discount": 55.0,
+          "ahorro": 363.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 363.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 200.0,
+        "precio_lista_est": 179.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 90.0,
+          "discount": 55.0,
+          "ahorro": 110.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 110.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 80.55,
+          "discount": 55.0,
+          "ahorro": 98.45
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 98.45,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-10": {
+    "program": {
+      "program_id": 31,
+      "program_name": "BUSINESS ANALYTICS",
+      "version_code": "BI-CZ-10",
+      "brochure_url": null,
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": null,
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 1000.0,
+        "precio_lista_est": 4500.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 450.0,
+          "discount": 55.0,
+          "ahorro": 550.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 550.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 2025.0,
+          "discount": 55.0,
+          "ahorro": 2475.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 2475.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 0.0,
+        "precio_lista_est": 0.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 0.0,
+          "discount": 55.0,
+          "ahorro": 0.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 0.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 0.0,
+          "discount": 55.0,
+          "ahorro": 0.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 0.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "EX-CP-05": {
+    "program": {
+      "program_id": 21,
+      "program_name": "MICROSOFT EXCEL INTERMEDIO PRESENCIAL",
+      "version_code": "EX-CP-05",
+      "brochure_url": "pdfs/BROCHURE EXCEL INTERMEDIO PRESENCIAL.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": "images/excelintpres.jpg",
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "Presencial",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_in_person",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 700.0,
+        "precio_lista_est": 640.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 315.0,
+          "discount": 55.0,
+          "ahorro": 385.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 385.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 288.0,
+          "discount": 55.0,
+          "ahorro": 352.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 352.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 190.0,
+        "precio_lista_est": 173.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 85.5,
+          "discount": 55.0,
+          "ahorro": 104.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 104.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 77.85,
+          "discount": 55.0,
+          "ahorro": 95.15
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 95.15,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "EX-CZ-03": {
+    "program": {
+      "program_id": 19,
+      "program_name": "MICROSOFT EXCEL AVANZADO",
+      "version_code": "EX-CZ-03",
+      "brochure_url": "pdfs/BROCHURE EXCEL AVANZADO.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\r\n\r\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\r\n🔹 Material digital y grabación de clases \r\n🔹 Certificado digital con respaldo *Microsoft Partner*\r\n🔹 03 Cursos Online de regalo con acceso ilimitado 📚\r\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\r\n🔹 Contenido Integrado con Chat GPT\r\n🔹 Garantía de Aprendizaje 100%\r\n\r\n🚨 *Revisa el BROCHURE* 👇🏻",
+      "link": "https://we-educacion.com/slides/microsoft-excel-avanzado-59",
+      "presentation": "El lenguaje de la eficiencia es Excel Avanzado 🔥\nAprenderás funciones complejas, tablas dinámicas y automatización aplicadas a negocios reales 💼.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/excelavanz.jpg",
+      "profile_student": "📘 ¡Perfecto! Saber *EXCEL AVANZ* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "🚀 Buenísimo, *EXCEL AVANZ* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Excel Avanzado",
+        "excel avanz."
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 470.0,
+        "precio_lista_est": 440.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 211.5,
+          "discount": 55.0,
+          "ahorro": 258.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 258.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 198.0,
+          "discount": 55.0,
+          "ahorro": 242.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 242.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 128.0,
+        "precio_lista_est": 119.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 57.6,
+          "discount": 55.0,
+          "ahorro": 70.4
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 70.4,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 53.55,
+          "discount": 55.0,
+          "ahorro": 65.45
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 65.45,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CP-05": {
+    "program": {
+      "program_id": 38,
+      "program_name": "POWER BI AVANZADO - DAX PRESENCIAL",
+      "version_code": "BI-CP-05",
+      "brochure_url": "pdfs/BROCHURE POWER BI AVANZADO PRESENCIAL.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": "",
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "Presencial",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_in_person",
+      "synonyms": [
+        "Power BI Avanzado"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 940.0,
+        "precio_lista_est": 860.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 423.0,
+          "discount": 55.0,
+          "ahorro": 517.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 517.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 387.0,
+          "discount": 55.0,
+          "ahorro": 473.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 473.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 255.0,
+        "precio_lista_est": 233.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 114.75,
+          "discount": 55.0,
+          "ahorro": 140.25
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 140.25,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 104.85,
+          "discount": 55.0,
+          "ahorro": 128.15
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 128.15,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CP-12": {
+    "program": {
+      "program_id": 10,
+      "program_name": "SAP S/4 HANA MM: LOGÍSTICA Y MATERIALES PRESENCIAL",
+      "version_code": "SA-CP-12",
+      "brochure_url": "pdfs/BROCHURE SAP S4 HANA MM PRESENCIAL.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": null,
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "Presencial",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_in_person",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 1100.0,
+        "precio_lista_est": 900.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 495.0,
+          "discount": 55.0,
+          "ahorro": 605.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 605.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 405.0,
+          "discount": 55.0,
+          "ahorro": 495.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 495.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 298.0,
+        "precio_lista_est": 244.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 134.1,
+          "discount": 55.0,
+          "ahorro": 163.9
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 163.9,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 109.8,
+          "discount": 55.0,
+          "ahorro": 134.2
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 134.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-01": {
+    "program": {
+      "program_id": 25,
+      "program_name": "SQL SERVER FOR ANALYTICS",
+      "version_code": "BI-CZ-01",
+      "brochure_url": "pdfs/BROCHURE SQL SERVER.pdf",
+      "benefits": "🔵 *Utilizarán SQL Server* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sql-server-for-analytics-52",
+      "presentation": "*El lenguaje de las empresas hoy son los datos* 🚀 \nAprende a manejar bases de datos y hacer consultas prácticas para gestionar información de forma eficiente 📊\nAhora te adjunto la información a detalle 👇🏻",
+      "presentation_url": "images/sqlserver.jpg",
+      "profile_student": "¡Perfecto!, dominar SQL Server te hará más atractivo para recruiters, ya que es una habilidad muy valorada en prácticas y primeros empleos.",
+      "profile_professional": "Buenísimo, SQL Server es clave en muchas empresas. Este curso te dará ventaja frente a otros candidatos y aumentará tus opciones laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SQL Server",
+        "Curso SQL Server",
+        "sql"
+      ],
+      "editions": [
+        {
+          "start_date": "15/12/2025",
+          "end_date": "26/12/2025",
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": "Lunes, Miercoles y Viernes 7PM - 10PM"
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 840.0,
+        "precio_lista_est": 750.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 378.0,
+          "discount": 55.0,
+          "ahorro": 462.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 462.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 337.5,
+          "discount": 55.0,
+          "ahorro": 412.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 412.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 228.0,
+        "precio_lista_est": 203.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 102.6,
+          "discount": 55.0,
+          "ahorro": 125.4
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 125.4,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 91.35,
+          "discount": 55.0,
+          "ahorro": 111.65
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 111.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-12": {
+    "program": {
+      "program_id": 7,
+      "program_name": "SAP S/4 HANA HCM: GESTIÓN DEL CAPITAL HUMANO",
+      "version_code": "SA-CZ-12",
+      "brochure_url": "pdfs/BROCHURE SAP S4 HANA HCM.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\r\n\r\n🔹 Acceso a Campus Virtual WE 👩🏻‍🏫\r\n🔹 Material digital y grabación de clases \r\n🔹 Certificado digital con respaldo *SAP Partner*\r\n🔹 03 Cursos Online de regalo con acceso ilimitado 📚\r\n🔹 Taller de Automatización SAP con RPA\r\n🔹 Garantía de Aprendizaje 100% \r\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\r\n\r\n🔹 *Utilizarán SAP HANA* 👩🏻‍💻\r\n👉🏼 Incluye tutorial y manual de instalación\r\n👉🏼 12 meses de Licencia SAP para practicar\r\n👉🏼 Contarás con Soporte técnico\r\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\r\n\r\n🚨 *Revisa el BROCHURE* 👇🏻",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-hcm-1134#",
+      "presentation": "El capital más importante son las personas 👤\nCon SAP HANA HCM aprenderás a gestionar talento humano, nóminas y procesos de RRHH en entornos reales 📊.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/hcm.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con SAP HCM podrás acceder a prácticas en recursos humanos.",
+      "profile_professional": "💼 Buenísimo, SAP HCM es muy buscado en empresas que manejan recursos humanos.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SAP HANA HCM",
+        "SAP S/4 HANA HCM"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 850.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 382.5,
+          "discount": 55.0,
+          "ahorro": 467.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 467.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 230.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 103.5,
+          "discount": 55.0,
+          "ahorro": 126.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 126.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CP-01": {
+    "program": {
+      "program_id": 64,
+      "program_name": "POWER APPS Y POWER AUTOMATE PRESENCIAL",
+      "version_code": "PC-CP-01",
+      "brochure_url": "pdfs/BROCHURE POWER APPS Y AUTOMATE PRESENCIAL.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": "images/powerapppre.jpg",
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "Presencial",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_in_person",
+      "synonyms": [
+        "Power Apps & Automate - Presencial",
+        "*Power Apps y Power Automate Presencial*",
+        "Power Apps & Automate | Presencial",
+        "Power Apps & Automate Presencial"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 940.0,
+        "precio_lista_est": 860.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 423.0,
+          "discount": 55.0,
+          "ahorro": 517.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 517.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 387.0,
+          "discount": 55.0,
+          "ahorro": 473.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 473.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 255.0,
+        "precio_lista_est": 233.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 114.75,
+          "discount": 55.0,
+          "ahorro": 140.25
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 140.25,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 104.85,
+          "discount": 55.0,
+          "ahorro": 128.15
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 128.15,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "DM-CZ-01": {
+    "program": {
+      "program_id": 88,
+      "program_name": "AUTOCAD",
+      "version_code": "DM-CZ-01",
+      "brochure_url": null,
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": null,
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 730.0,
+        "precio_lista_est": 680.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 328.5,
+          "discount": 55.0,
+          "ahorro": 401.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 401.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 306.0,
+          "discount": 55.0,
+          "ahorro": 374.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 374.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 198.0,
+        "precio_lista_est": 184.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 89.1,
+          "discount": 55.0,
+          "ahorro": 108.9
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 108.9,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 82.8,
+          "discount": 55.0,
+          "ahorro": 101.2
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 101.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PG-CZ-03": {
+    "program": {
+      "program_id": 84,
+      "program_name": "REACT JS & REACT NATIVE",
+      "version_code": "PG-CZ-03",
+      "brochure_url": "pdfs/BROCHURE REACT JS & REACT NATIVE.pdf",
+      "benefits": "🔵 *Utilizarán HTML y CSS* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/react-js-react-native-1107",
+      "presentation": "Las páginas modernas hablan el lenguaje de React JS 💡\nCon este programa aprenderás a crear interfaces dinámicas y profesionales, aplicadas a proyectos reales 🌐.\nAquí te comparto la información 👇🏻",
+      "presentation_url": "images/react.jpg",
+      "profile_student": "🚀 ¡Perfecto! Saber React JS te dará ventaja para conseguir prácticas en desarrollo web.",
+      "profile_professional": "💼 Buenísimo, React JS es altamente solicitado en empresas tecnológicas.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 620.0,
+        "precio_lista_est": 550.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 279.0,
+          "discount": 55.0,
+          "ahorro": 341.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 341.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 247.5,
+          "discount": 55.0,
+          "ahorro": 302.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 302.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 168.0,
+        "precio_lista_est": 149.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 75.6,
+          "discount": 55.0,
+          "ahorro": 92.4
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 92.4,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 67.05,
+          "discount": 55.0,
+          "ahorro": 81.95
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 81.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-02": {
+    "program": {
+      "program_id": 26,
+      "program_name": "SQL SERVER AVANZADO",
+      "version_code": "BI-CZ-02",
+      "brochure_url": "pdfs/BROCHURE SQL SERVER AVANZADO.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital con respaldo *Microsoft Partner*\n🔹 03 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Contenido Integrado con - Chat GPT\n🔹 Garantía de Aprendizaje 100% \n\n🔹 *Utilizarán SQL Server* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sql-server-avanzado-93",
+      "presentation": "El poder de los datos se libera con SQL Avanzado 🔎\nAprenderás consultas complejas y análisis de bases de datos aplicables a proyectos reales 💻.\nAquí tienes la info completa 👇🏻",
+      "presentation_url": "images/sqlavanz.jpg",
+      "profile_student": "🚀 ¡Perfecto! Saber SQL te dará ventaja en prácticas de análisis e inteligencia de negocios.",
+      "profile_professional": "💼 Buenísimo, SQL es muy demandado en empresas que manejan grandes volúmenes de datos.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SQL Server Avanzado",
+        "Curso SQL Server Avanzado"
+      ],
+      "editions": [
+        {
+          "start_date": "07/12/2025",
+          "end_date": "17/01/2026",
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": "Sábado 3PM - 6PM"
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 830.0,
+        "precio_lista_est": 740.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 373.5,
+          "discount": 55.0,
+          "ahorro": 456.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 456.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 333.0,
+          "discount": 55.0,
+          "ahorro": 407.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 407.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 225.0,
+        "precio_lista_est": 200.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 101.25,
+          "discount": 55.0,
+          "ahorro": 123.75
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 123.75,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 90.0,
+          "discount": 55.0,
+          "ahorro": 110.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 110.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-16": {
+    "program": {
+      "program_id": 36,
+      "program_name": "AZURE",
+      "version_code": "BI-CZ-16",
+      "brochure_url": "pdfs/BROCHURE AZURE DATA FUNDAMENTALS.pdf",
+      "benefits": "🔹 Utilizarán Azure Cloud 👩🏻‍💻\n👉🏼 Te guiamos en clases a crear tu Cuenta \n\n🚨 Por favor, revisa el BROCHURE 👇🏻\nAqui encontrarás la información completa del programa: Temario (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/azure-data-fundamentals-1225#",
+      "presentation": "El futuro de la tecnología se escribe en la nube 🌐\nCon Azure dominarás servicios en la nube de manera práctica y aplicable, con proyectos reales 💻.\nAquí tienes la info a detalle 👇🏻",
+      "presentation_url": "images/azure.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con *Azure* tendrás ventaja para conseguir prácticas en proyectos de nube.",
+      "profile_professional": "💼 Buenísimo, *Azure* es muy solicitado en empresas. Dominarlo aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "curso *Azure Data Fundamentals*",
+        "Azure",
+        "Azure Data Fundamentals"
+      ],
+      "editions": [
+        {
+          "start_date": "08/12/2025",
+          "end_date": "24/12/2025",
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": "Lunes, Miercoles y Viernes 7PM - 10PM"
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 400.0,
+        "precio_lista_est": 550.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 180.0,
+          "discount": 55.0,
+          "ahorro": 220.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 220.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 247.5,
+          "discount": 55.0,
+          "ahorro": 302.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 302.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 100.0,
+        "precio_lista_est": 149.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 45.0,
+          "discount": 55.0,
+          "ahorro": 55.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 55.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 67.05,
+          "discount": 55.0,
+          "ahorro": 81.95
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 81.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "LG-CZ-04": {
+    "program": {
+      "program_id": 46,
+      "program_name": "GESTIÓN DE TRANSPORTES Y CANALES DE DISTRIBUCIÓN",
+      "version_code": "LG-CZ-04",
+      "brochure_url": "pdfs/BROCHURE GESTION DE TRANSPORTE Y CANALES DE DISTRIBUCIÓN.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital incluido\n🔹 04 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Garantía de Aprendizaje 100%\n\n🔹 *Utilizarán Excel* 👩🏻‍💻\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/gestion-de-transportes-73",
+      "presentation": "La competitividad empresarial depende de una logística eficiente 📦\nCon Gestión de Transportes aprenderás a planificar, coordinar y optimizar rutas y costos en casos reales 🚛.\nAquí te comparto la información 👇🏻",
+      "presentation_url": "images/transpo.jpg",
+      "profile_student": "📊 ¡Perfecto! Saber *GEST TRANSPORTES* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "📘 Buenísimo, *GEST TRANSPORTES* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Gestión de Transportes",
+        "transporte"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 820.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 222.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PG-CZ-04": {
+    "program": {
+      "program_id": 85,
+      "program_name": "CIBERSEGURIDAD",
+      "version_code": "PG-CZ-04",
+      "brochure_url": "pdfs/BROCHURE CIBERSEGURIDAD.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": "La seguridad es la base de los líderes digitales de hoy 🔒\nCon Ciberseguridad aprenderás a proteger información crítica y prevenir riesgos en entornos reales 🌍.\nTe comparto la información 👇🏻",
+      "presentation_url": null,
+      "profile_student": "🚀 ¡Genial! Conocer *Ciberseguridad* te dará ventaja para prácticas en áreas tecnológicas.",
+      "profile_professional": "💼 Buenísimo, la *Ciberseguridad* es de las competencias más pedidas por las empresas.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 620.0,
+        "precio_lista_est": 550.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 279.0,
+          "discount": 55.0,
+          "ahorro": 341.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 341.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 247.5,
+          "discount": 55.0,
+          "ahorro": 302.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 302.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 168.0,
+        "precio_lista_est": 149.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 75.6,
+          "discount": 55.0,
+          "ahorro": 92.4
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 92.4,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 67.05,
+          "discount": 55.0,
+          "ahorro": 81.95
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 81.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "FI-CZ-06": {
+    "program": {
+      "program_id": 77,
+      "program_name": "CONTABILIDAD FINANCIERA CON ERP",
+      "version_code": "FI-CZ-06",
+      "brochure_url": "pdfs/BROCHURE Contabilidad Financiera con ERP.pdf",
+      "benefits": "🔹 Utilizarán CONCAR 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 Importante: Para la instalación se necesita una Laptop Windows\n\n🚨 Por favor, revisa el BROCHURE 👇🏻\nAqui encontrarás la información completa del programa: Temario (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/contabilidad-financiera-1129",
+      "presentation": "El idioma de los negocios es la contabilidad financiera 📊\nEn pocas semanas aprenderás a analizar estados financieros y tomar decisiones estratégicas 💼.\nAquí la información completa 👇🏻",
+      "presentation_url": null,
+      "profile_student": "🚀 ¡Genial! Conocer *Contabilidad Financiera* te dará ventaja en prácticas de áreas financieras.",
+      "profile_professional": "💼 Buenísimo, la *Contabilidad Financiera* es muy pedida por empresas y te abrirá más oportunidades.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 730.0,
+        "precio_lista_est": 680.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 328.5,
+          "discount": 55.0,
+          "ahorro": 401.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 401.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 306.0,
+          "discount": 55.0,
+          "ahorro": 374.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 374.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 198.0,
+        "precio_lista_est": 184.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 89.1,
+          "discount": 55.0,
+          "ahorro": 108.9
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 108.9,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 82.8,
+          "discount": 55.0,
+          "ahorro": 101.2
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 101.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-06": {
+    "program": {
+      "program_id": 30,
+      "program_name": "DATA ANALYTICS",
+      "version_code": "BI-CZ-06",
+      "brochure_url": "pdfs/BROCHURE Data Analytics.pdf",
+      "benefits": "🔵 *Utilizarán Orange Data Mining* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/data-analytics-262",
+      "presentation": "📊 *Los datos son el nuevo motor de las empresas* 🚀\nEn pocas semanas aprenderás a analizar, interpretar y visualizar información con herramientas prácticas de Data Analytics, transformando datos en decisiones estratégicas 💡📈\nAhora te comparto la información a detalle 👇🏻",
+      "presentation_url": "images/data.jpg",
+      "profile_student": "🌍 ¡Perfecto! Saber *DATA ANALYTICS* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "🛠️ Buenísimo, *DATA ANALYTICS* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Data Analytics"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 740.0,
+        "precio_lista_est": 660.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 333.0,
+          "discount": 55.0,
+          "ahorro": 407.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 407.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 297.0,
+          "discount": 55.0,
+          "ahorro": 363.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 363.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 200.0,
+        "precio_lista_est": 179.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 90.0,
+          "discount": 55.0,
+          "ahorro": 110.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 110.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 80.55,
+          "discount": 55.0,
+          "ahorro": 98.45
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 98.45,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "MK-CZ-03": {
+    "program": {
+      "program_id": 87,
+      "program_name": "ESTRATEGIAS Y TÉCNICAS COMERICALES",
+      "version_code": "MK-CZ-03",
+      "brochure_url": "pdfs/BROCHURE ESTRATEGIAS Y TECNICAS COMERCIALES.pdf",
+      "benefits": "👩🏻‍💻 Aplicarán Automatización de correos, Journey Map, Plan de Acción y mucho más. \n\n🚨 Por favor, revisa el BROCHURE 👇🏻\nAqui encontrarás la información completa del programa: Temario (malla curricular) y todos los BENEFICIOS 📚\n\n👉🏼 Te comparto un Modelo de Certificado que elevará tu perfil profesional ",
+      "link": null,
+      "presentation": "El motor de las empresas líderes es la gestión comercial estratégica 💡\nCon Estrategias y Técnicas Comerciales aprenderás a diseñar y aplicar tácticas de venta con casos reales 🏆.\nAquí te comparto la información 👇🏻",
+      "presentation_url": null,
+      "profile_student": "🚀 ¡Perfecto! Saber *ESTR. Y TEC. COMERCIALES* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "💼 Buenísimo, *ESTR. Y TEC. COMERCIALES* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 650.0,
+        "precio_lista_est": 600.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 292.5,
+          "discount": 55.0,
+          "ahorro": 357.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 357.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 270.0,
+          "discount": 55.0,
+          "ahorro": 330.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 330.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 176.0,
+        "precio_lista_est": 163.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 79.2,
+          "discount": 55.0,
+          "ahorro": 96.8
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 96.8,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 73.35,
+          "discount": 55.0,
+          "ahorro": 89.65
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 89.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "MEMB-03": {
+    "program": {
+      "program_id": 169,
+      "program_name": "MEMBRESIA GOLDEN",
+      "version_code": "MEMB-03",
+      "brochure_url": null,
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": null,
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Membresía",
+      "modality_program": "Online",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_online",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 0,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 1300.0,
+        "precio_lista_est": 1300.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 585.0,
+          "discount": 55.0,
+          "ahorro": 715.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 715.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 585.0,
+          "discount": 55.0,
+          "ahorro": 715.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 715.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 351.0,
+        "precio_lista_est": 351.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 157.95,
+          "discount": 55.0,
+          "ahorro": 193.05
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 193.05,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 157.95,
+          "discount": 55.0,
+          "ahorro": 193.05
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 193.05,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-11": {
+    "program": {
+      "program_id": 6,
+      "program_name": "SAP S/4 HANA FI: CONTABILIDAD FINANCIERA",
+      "version_code": "SA-CZ-11",
+      "brochure_url": "pdfs/BROCHURE SAP HANA FI MODULO FINANZAS.pdf",
+      "benefits": "🔵 *Utilizarán SAP HANA* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 12 meses de Licencia SAP para practicar\n👉🏼 Contarás con Soporte técnico\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-fi-54",
+      "presentation": "El lenguaje financiero global se habla con SAP HANA FI 💼\nCon este programa aprenderás a gestionar contabilidad y finanzas de forma práctica en SAP 🚀.\nAquí la información completa 👇🏻",
+      "presentation_url": "images/sapfi.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con SAP FI tendrás ventaja en prácticas de contabilidad y finanzas.",
+      "profile_professional": "💼 Buenísimo, SAP FI es clave en empresas que manejan contabilidad y finanzas.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SAP HANA FI",
+        "SAP S/4 HANA FI"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 900.0,
+        "precio_lista_est": 750.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 405.0,
+          "discount": 55.0,
+          "ahorro": 495.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 495.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 337.5,
+          "discount": 55.0,
+          "ahorro": 412.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 412.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 244.0,
+        "precio_lista_est": 203.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 109.8,
+          "discount": 55.0,
+          "ahorro": 134.2
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 134.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 91.35,
+          "discount": 55.0,
+          "ahorro": 111.65
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 111.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "LG-CZ-20": {
+    "program": {
+      "program_id": 44,
+      "program_name": "PLANEAMIENTO Y PRONÓSTICO DE LA DEMANDA",
+      "version_code": "LG-CZ-20",
+      "brochure_url": "pdfs/BROCHURE PLANEAMIENTO Y PRONÓSTICO DE LA DEMANDA.pdf",
+      "benefits": "🔵 *Utilizarán Excel* 👩🏻‍💻\n👉🏼 *¡Te regalamos el Curso Excel Intermedio!*\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/planeamiento-pronostico-de-la-demanda-78",
+      "presentation": "Los líderes de hoy no solo ejecutan, anticipan 💡\nCon Planeamiento y Pronóstico desarrollarás habilidades para proyectar escenarios reales y tomar decisiones con visión estratégica.\nRevisa la información completa aquí 👇🏻",
+      "presentation_url": "images/planypronost.jpg",
+      "profile_student": "¡Perfecto! 🔑 Tener conocimientos en Planeamiento y Pronóstico te dará ventaja en prácticas en planeamiento o finanzas 💹.",
+      "profile_professional": "Buenísimo 💼, esta herramienta es clave en empresas que buscan profesionales capaces de anticipar y planear estratégicamente 🧭.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Planeamiento y pronóstico de la demanda",
+        "Curso Plan. Pronóstico de la Demanda"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 830.0,
+        "precio_lista_est": 770.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 373.5,
+          "discount": 55.0,
+          "ahorro": 456.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 456.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 346.5,
+          "discount": 55.0,
+          "ahorro": 423.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 423.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 225.0,
+        "precio_lista_est": 209.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 101.25,
+          "discount": 55.0,
+          "ahorro": 123.75
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 123.75,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 94.05,
+          "discount": 55.0,
+          "ahorro": 114.95
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 114.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CZ-04": {
+    "program": {
+      "program_id": 58,
+      "program_name": "GESTIÓN DE INDICADORES KPIS Y OKRS",
+      "version_code": "PC-CZ-04",
+      "brochure_url": "pdfs/BROCHURE KPI'S Y OKR'S.pdf",
+      "benefits": "🔵*¡Certificado Adicional!* ⭐\n👉🏻 Certificado *OKR Master* tiene la inversión de *$50* ~(Normal $150)~\n_Incluye material de práctica y 2 intentos del examen_\n\n🔹 *Utilizarán Excel* 👩🏻‍💻\n👉🏻 ¡Te regalamos el Curso Online!\n👉🏻 Incluye plantillas y formatos\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/kpi-s-y-okr-s-203",
+      "presentation": "El éxito de los líderes está en medir lo que importa 📈\nCon KPIs y OKRs aprenderás a establecer indicadores y objetivos estratégicos aplicados a casos reales 💼.\nAquí la información completa 👇🏻",
+      "presentation_url": "images/kpis.jpg",
+      "profile_student": "🛠️ ¡Perfecto! Saber *KPIS Y OKRS* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "✨ Buenísimo, *KPIS Y OKRS* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "KPI's y OKR's"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 650.0,
+        "precio_lista_est": 580.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 292.5,
+          "discount": 55.0,
+          "ahorro": 357.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 357.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 261.0,
+          "discount": 55.0,
+          "ahorro": 319.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 319.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 176.0,
+        "precio_lista_est": 157.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 79.2,
+          "discount": 55.0,
+          "ahorro": 96.8
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 96.8,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 70.65,
+          "discount": 55.0,
+          "ahorro": 86.35
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 86.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PY-CZ-06": {
+    "program": {
+      "program_id": 71,
+      "program_name": "GESTIÓN DE PROYECTOS I",
+      "version_code": "PY-CZ-06",
+      "brochure_url": "pdfs/BROCHURE GESTION DE PROYECTOS.pdf",
+      "benefits": "🔵 *Utilizarán Excel*\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/gestion-de-proyectos-162",
+      "presentation": "El liderazgo moderno comienza con la planificación efectiva 🗂️\nCon Gestión de Proyectos I aprenderás las bases y herramientas clave para dirigir proyectos con éxito 🚀.\nAquí la información completa 👇🏻",
+      "presentation_url": "images/gestproyect.jpg",
+      "profile_student": "¡Perfecto!, la gestión de proyectos es muy valorada por las empresas y te hará destacar al postular a prácticas 🧳",
+      "profile_professional": "Buenísimo, la *gestión de proyectos* es muy demandada y te dará un plus en tu CV y más oportunidades laborales 🧳",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Gestión de Proyectos"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 820.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 222.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-10": {
+    "program": {
+      "program_id": 5,
+      "program_name": "SAP S/4 HANA SD: LOGÍSTICA Y DISTRIBUCIÓN",
+      "version_code": "SA-CZ-10",
+      "brochure_url": "pdfs/BROCHURE SAP S4 HANA SD.pdf",
+      "benefits": "🔵 *Utilizarán SAP HANA* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 12 meses de Licencia SAP para practicar\n👉🏼 Contarás con Soporte técnico\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-sd-194",
+      "presentation": "Las ventas y distribución de clase mundial se gestionan con SAP HANA SD 🌍\nAprenderás a optimizar procesos comerciales, facturación y clientes en entornos prácticos 💼.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/sapsd.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con SAP SD destacarás en prácticas en áreas comerciales y de supply chain.",
+      "profile_professional": "💼 Buenísimo, SAP SD es muy valorado en empresas comerciales y de logística.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SAP HANA SD",
+        "SAP S/4 HANA SD"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 850.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 382.5,
+          "discount": 55.0,
+          "ahorro": 467.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 467.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 230.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 103.5,
+          "discount": 55.0,
+          "ahorro": 126.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 126.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "LG-CZ-19": {
+    "program": {
+      "program_id": 50,
+      "program_name": "SUPPLY CHAIN ANALYTICS",
+      "version_code": "LG-CZ-19",
+      "brochure_url": "pdfs/BROCHURE SUPPLY CHAIN ANALYTICS.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🧑🏻‍🏫 *Docente* Supervisor de Cadena de Suministros En *Samsung* \n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital incluido\n🔹 05 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Garantía de Aprendizaje 100%\n\n🔹 Utilizarán Python👩🏻‍💻\n👉🏼 *¡Te regalamos el Curso Python Online!*\n👉🏼 Incluye videotutorial y manual de Instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/supply-chain-analytics-472",
+      "presentation": "La competitividad global se gana con Supply Chain Analytics 🌐\nAprenderás a analizar y optimizar cadenas de suministro usando datos estratégicos 📊.\nAquí tienes la información 👇🏻",
+      "presentation_url": null,
+      "profile_student": "🚀 ¡Perfecto! Saber Supply Chain Analytics te dará ventaja en prácticas de logística.",
+      "profile_professional": "💼 Buenísimo, Supply Chain Analytics es clave en empresas de logística y distribución.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 640.0,
+        "precio_lista_est": 610.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 288.0,
+          "discount": 55.0,
+          "ahorro": 352.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 352.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 274.5,
+          "discount": 55.0,
+          "ahorro": 335.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 335.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 173.0,
+        "precio_lista_est": 165.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 77.85,
+          "discount": 55.0,
+          "ahorro": 95.15
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 95.15,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 74.25,
+          "discount": 55.0,
+          "ahorro": 90.75
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 90.75,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PY-CZ-04": {
+    "program": {
+      "program_id": 69,
+      "program_name": "GESTIÓN FINANCIERA DE PROYECTOS",
+      "version_code": "PY-CZ-04",
+      "brochure_url": "pdfs/BROCHURE GESTIÓN FINANCIERA DE PROYECTOS.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a Campus Virtual WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital del curso\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 02 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Garantía de Aprendizaje 100%\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/gestion-financiera-de-proyectos-637",
+      "presentation": "El lenguaje de los líderes de hoy es la *gestión estratégica* 🚀\nEn pocas semanas aprenderás a manejar las *finanzas de proyectos* de manera práctica, aplicable y con casos reales de negocio 💼.\nAhora te adjunto la información a detalle 👇🏻",
+      "presentation_url": "images/gestfinanc.jpg",
+      "profile_student": "¡Perfecto!, la gestión financiera de proyectos es muy valorada por las empresas y te hará destacar al postular a prácticas o nuevos retos. 🧳",
+      "profile_professional": "Buenísimo, aprender gestión financiera de proyectos te dará un plus en tu CV y más oportunidades laborales. 🧳",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Gestión Financiera de Proyectos",
+        "gest financiera",
+        "gest fi proy",
+        "gest financiera"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 710.0,
+        "precio_lista_est": 610.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 274.5,
+          "discount": 55.0,
+          "ahorro": 335.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 335.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 192.0,
+        "precio_lista_est": 165.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 74.25,
+          "discount": 55.0,
+          "ahorro": 90.75
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 90.75,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "FI-CZ-07": {
+    "program": {
+      "program_id": 78,
+      "program_name": "PLANEAMIENTO FINANCIERO",
+      "version_code": "FI-CZ-07",
+      "brochure_url": "pdfs/BROCHURE PLANEAMIENTO FINANCIERO.pdf",
+      "benefits": "🔹 Utilizarán Excel 👩🏻‍💻\n\n🚨 Por favor, revisa el BROCHURE 👇🏻\nAqui encontrarás la información completa del programa: Temario (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/planeamiento-financiero-1207",
+      "presentation": "El lenguaje de los líderes de negocio es la planificación financiera estratégica 📊\nCon Planeamiento Financiero aprenderás a proyectar, controlar y tomar decisiones con casos reales 💼.\nAquí la información completa 👇🏻",
+      "presentation_url": "images/planfinan.jpg",
+      "profile_student": "🚀 ¡Perfecto! Saber Planeamiento Financiero te ayudará a destacar en prácticas en áreas de finanzas.",
+      "profile_professional": "💼 Buenísimo, Planeamiento Financiero es clave para acceder a roles de finanzas y crecer profesionalmente.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Planeamiento Financiero"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 730.0,
+        "precio_lista_est": 680.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 328.5,
+          "discount": 55.0,
+          "ahorro": 401.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 401.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 306.0,
+          "discount": 55.0,
+          "ahorro": 374.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 374.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 198.0,
+        "precio_lista_est": 184.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 89.1,
+          "discount": 55.0,
+          "ahorro": 108.9
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 108.9,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 82.8,
+          "discount": 55.0,
+          "ahorro": 101.2
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 101.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "MEMB-01": {
+    "program": {
+      "program_id": 167,
+      "program_name": "MEMBRESIA BLACK",
+      "version_code": "MEMB-01",
+      "brochure_url": null,
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": null,
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Membresía",
+      "modality_program": "Online",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_online",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 0,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 4800.0,
+        "precio_lista_est": 4800.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 2160.0,
+          "discount": 55.0,
+          "ahorro": 2640.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 2640.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 2160.0,
+          "discount": 55.0,
+          "ahorro": 2640.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 2640.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 1297.0,
+        "precio_lista_est": 1297.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 583.65,
+          "discount": 55.0,
+          "ahorro": 713.35
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 713.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 583.65,
+          "discount": 55.0,
+          "ahorro": 713.35
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 713.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-09": {
+    "program": {
+      "program_id": 4,
+      "program_name": "SAP S/4 HANA PP: PRODUCCIÓN",
+      "version_code": "SA-CZ-09",
+      "brochure_url": "pdfs/BROCHURE SAP HANA PP MODULO PRODUCCION.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\r\n\r\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\r\n🔹 Material digital y grabación de clases \r\n🔹 Certificado digital con respaldo *SAP Partner*\r\n🔹 04 Cursos Online de regalo con acceso ilimitado 📚\r\n🔹 Acceso a *Curso SAP R3 con certificación* incluida\r\n🔹 Taller de Automatización SAP con RPA\r\n🔹 Garantía de Aprendizaje 100% \r\n\r\n🔹 *Utilizarán SAP HANA* 👩🏻‍💻\r\n👉🏼 Incluye tutorial y manual de instalación\r\n👉🏼 12 meses de Licencia SAP para practicar\r\n👉🏼 Contarás con Soporte técnico\r\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\r\n\r\n🚨 *Revisa el BROCHURE* 👇🏻",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-pp-66",
+      "presentation": "La producción inteligente se gestiona con SAP HANA PP 📈\nCon este programa aprenderás a planificar y ejecutar procesos productivos con casos aplicados 💼.\nAquí la info completa 👇🏻",
+      "presentation_url": "images/sappp.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con SAP PP tendrás ventaja en prácticas de operaciones y producción.",
+      "profile_professional": "💼 Buenísimo, SAP PP es muy requerido en empresas de manufactura y supply chain.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SAP S/4 HANA PP",
+        "SAP PP",
+        "*SAP PP*",
+        "curso *SAP PP*"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 850.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 382.5,
+          "discount": 55.0,
+          "ahorro": 467.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 467.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 230.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 103.5,
+          "discount": 55.0,
+          "ahorro": 126.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 126.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "LG-CZ-15": {
+    "program": {
+      "program_id": 48,
+      "program_name": "KPIS LOGÍSTICOS CON POWER BI",
+      "version_code": "LG-CZ-15",
+      "brochure_url": "pdfs/BROCHURE KPIS LOGISTICOS CON POWER BI.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital incluido\n🔹 04 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Garantía de Aprendizaje 100%\n\n🔹 *Necesitas tener conocimientos en POWER BI* 👩🏻‍💻\n👉🏼 ¡Te regalamos el Curso Online Certificado!\n👉🏼 Incluye tutorial y manual de instalación\n\n🚨 *Revisa el BROCHURE* 👇🏻",
+      "link": "https://we-educacion.com/slides/kpi-s-logisticos-con-power-bi-271",
+      "presentation": "La logística inteligente se mide con indicadores estratégicos 📦\nCon KPIs Logísticos en Power BI aprenderás a visualizar y analizar datos logísticos en dashboards de alto impacto 🚛.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/kpispo.jpg",
+      "profile_student": "✨ ¡Perfecto! Saber *KPIS LOGÍSTICOS POWER BI* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "🎓 Buenísimo, *KPIS LOGÍSTICOS POWER BI* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Kpi's Logísticos con Power BI",
+        "KPIS Logísticos"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 640.0,
+        "precio_lista_est": 610.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 288.0,
+          "discount": 55.0,
+          "ahorro": 352.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 352.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 274.5,
+          "discount": 55.0,
+          "ahorro": 335.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 335.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 173.0,
+        "precio_lista_est": 165.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 77.85,
+          "discount": 55.0,
+          "ahorro": 95.15
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 95.15,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 74.25,
+          "discount": 55.0,
+          "ahorro": 90.75
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 90.75,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-13": {
+    "program": {
+      "program_id": 8,
+      "program_name": "SAP S/4 HANA PM: MANTENIMIENTO DE PLANTA",
+      "version_code": "SA-CZ-13",
+      "brochure_url": "pdfs/BROCHURE SAP S4 HANA PM.pdf",
+      "benefits": "🔵 *Utilizarán SAP HANA* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 12 meses de Licencia SAP para practicar\n👉🏼 Contarás con Soporte técnico\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-pm-1127",
+      "presentation": "El lenguaje del mantenimiento eficiente es SAP HANA PM ⚙️\nAprenderás a planificar, controlar y optimizar la gestión de mantenimiento en empresas reales 🚀.\nAquí tienes la información 👇🏻",
+      "presentation_url": "images/sappm.jpg",
+      "profile_student": "🚀 ¡Perfecto! Saber SAP PM te dará ventaja en prácticas en gestión de operaciones.",
+      "profile_professional": "💼 Buenísimo, SAP PM es clave en empresas de manufactura y energía.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SAP HANA PM",
+        "SAP S/4 HANA PM"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 850.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 382.5,
+          "discount": 55.0,
+          "ahorro": 467.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 467.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 230.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 103.5,
+          "discount": 55.0,
+          "ahorro": 126.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 126.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "LG-CZ-03": {
+    "program": {
+      "program_id": 45,
+      "program_name": "GERENCIA DE CENTROS DE DISTRIBUCIÓN Y ALMACENES",
+      "version_code": "LG-CZ-03",
+      "brochure_url": "pdfs/BROCHURE DISTRIBUCION Y ALMACENES.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a *Campus Virtual* WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital incluido\n🔹 *05 Cursos Online de regalo* con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Garantía de Aprendizaje 100%\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/distribucion-y-almacenes-68",
+      "presentation": "La clave de la logística moderna es la gestión eficiente de centros de distribución 📦\nCon este programa aprenderás a optimizar operaciones, inventarios y flujos reales de negocio 💼.\nAquí te comparto la información 👇🏻",
+      "presentation_url": "images/gercentro.jpg",
+      "profile_student": "🏆 ¡Perfecto! Saber *GER. CENTRO DISTRIB.* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "📈 Buenísimo, *GER. CENTRO DISTRIB.* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 820.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 222.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PY-CZ-01": {
+    "program": {
+      "program_id": 68,
+      "program_name": "MICROSOFT PROJECT: GESTIÓN DE PROYECTOS",
+      "version_code": "PY-CZ-01",
+      "brochure_url": "pdfs/BROCHURE MS PROJECT.pdf",
+      "benefits": "🔵 *Utilizarán MS Project* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/ms-project-basico-intermedio-95",
+      "presentation": "✨ *Planificar bien es la clave para que todo proyecto tenga éxito.*\nAprende a gestionar tareas, tiempos y recursos con Microsoft Project de forma práctica y profesional 📅\nAhora te adjunto la información a detalle 👇🏻",
+      "presentation_url": "images/msproject.jpg",
+      "profile_student": "🚀 ¡Perfecto! Saber MS Project te dará ventaja en prácticas relacionadas a gestión de proyectos.",
+      "profile_professional": "💼 Buenísimo, MS Project es muy valorado por las empresas que buscan profesionales de gestión.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "MS Project",
+        "Microsoft Project",
+        "project"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 650.0,
+        "precio_lista_est": 580.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 292.5,
+          "discount": 55.0,
+          "ahorro": 357.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 357.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 261.0,
+          "discount": 55.0,
+          "ahorro": 319.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 319.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 176.0,
+        "precio_lista_est": 157.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 79.2,
+          "discount": 55.0,
+          "ahorro": 96.8
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 96.8,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 70.65,
+          "discount": 55.0,
+          "ahorro": 86.35
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 86.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PG-CZ-01": {
+    "program": {
+      "program_id": 82,
+      "program_name": "PROGRAMACIÓN WEB",
+      "version_code": "PG-CZ-01",
+      "brochure_url": "pdfs/BROCHURE INTRODUCCIÓN A LA PROGRAMACIÓN WEB.pdf",
+      "benefits": "🔵 *Utilizarán HTML y CSS* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/programacion-web-516",
+      "presentation": "El futuro digital se construye con desarrollo web 🚀\nCon Programación Web aprenderás a diseñar y crear aplicaciones online aplicables a proyectos reales 💻.\nAquí la info completa 👇🏻",
+      "presentation_url": "images/progweb.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con Programación Web tendrás más oportunidades en prácticas de tecnología.",
+      "profile_professional": "💼 Buenísimo, Programación Web es una de las competencias más buscadas por empresas.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Introducción a la Programación Web",
+        "programacion web",
+        " Curso Programación Web"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 620.0,
+        "precio_lista_est": 550.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 279.0,
+          "discount": 55.0,
+          "ahorro": 341.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 341.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 247.5,
+          "discount": 55.0,
+          "ahorro": 302.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 302.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 168.0,
+        "precio_lista_est": 149.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 75.6,
+          "discount": 55.0,
+          "ahorro": 92.4
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 92.4,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 67.05,
+          "discount": 55.0,
+          "ahorro": 81.95
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 81.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CZ-13": {
+    "program": {
+      "program_id": 62,
+      "program_name": "MODELAMIENTO DE PROCESOS CON BIZAGI",
+      "version_code": "PC-CZ-13",
+      "brochure_url": "pdfs/BROCHURE MODELAMIENTO DE PROCESOS CON BIZAGI.pdf",
+      "benefits": "🔵 *Utilizarán Bizagi Modeler & Studio* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 Incluye contenido para Simulación y Automatización de proceso\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/modelamiento-de-procesos-con-bizagi-118",
+      "presentation": "*Entender el proceso es clave para cualquier proyecto* 🚀 \nAprende a diseñar, optimizar y automatizar procesos con Bizagi de forma práctica ⚙️\nAhora te adjunto la información a detalle 👇🏻",
+      "presentation_url": "images/bizagi.jpg",
+      "profile_student": "🚀 ¡Perfecto! Conocer Model Biz. será un plus para destacar en prácticas profesionales.",
+      "profile_professional": "💼 Buenísimo, dominar Model Biz. te dará más oportunidades en empresas que buscan perfiles analíticos.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Bizagi",
+        "Modelamiento de Procesos con BIZAGI"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 650.0,
+        "precio_lista_est": 580.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 292.5,
+          "discount": 55.0,
+          "ahorro": 357.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 357.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 261.0,
+          "discount": 55.0,
+          "ahorro": 319.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 319.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 176.0,
+        "precio_lista_est": 157.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 79.2,
+          "discount": 55.0,
+          "ahorro": 96.8
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 96.8,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 70.65,
+          "discount": 55.0,
+          "ahorro": 86.35
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 86.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "LG-CZ-18": {
+    "program": {
+      "program_id": 49,
+      "program_name": "GESTIÓN DE COMPRAS Y PROVEEDORES",
+      "version_code": "LG-CZ-18",
+      "brochure_url": "pdfs/BROCHURE GEST DE COMPRAS Y PROVEEDORES.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a Campus Virtual WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital \n🔹 04 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Garantía de Aprendizaje 100%\n\n🚨 *Revisa el BROCHURE* 👇🏻",
+      "link": "https://we-educacion.com/slides/gestion-de-compras-y-proveedores-74",
+      "presentation": "La clave de la rentabilidad está en una gestión estratégica de compras 💰\nCon Gestión de Compras y Proveedores aprenderás a negociar, evaluar y optimizar relaciones con proveedores 💼.\nAquí te comparto la info 👇🏻",
+      "presentation_url": "images/gestcomp.jpg",
+      "profile_student": "💼 ¡Perfecto! Saber *GEST. COMP. Y PROV.* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "🔑 Buenísimo, *GEST. COMP. Y PROV.* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Gestión de Compras y Proveedores"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 820.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 222.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "EX-CZ-02": {
+    "program": {
+      "program_id": 18,
+      "program_name": "MICROSOFT EXCEL INTERMEDIO",
+      "version_code": "EX-CZ-02",
+      "brochure_url": "pdfs/BROCHURE EXCEL INTERMEDIO.pdf",
+      "benefits": "🔵 *Conoce TODOS los BENEFICIOS a los que accedes*\n\n🔹 Acceso a Campus Virtual WE 👩🏻‍🏫\n🔹 Material digital y grabación de clases \n🔹 Certificado digital con respaldo *Microsoft Partner*\n🔹 03 Cursos Online de regalo con acceso ilimitado 📚\n🔹 Desarrollo y seguimiento de tu proyecto *(Evaluado)*\n🔹 Contenido Integrado con Chat GPT\n🔹 Garantía de Aprendizaje 100%\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/microsoft-excel-intermedio-82",
+      "presentation": "El siguiente paso en tu crecimiento es Excel Intermedio 🚀\nConsolidarás fórmulas, tablas y reportes aplicables en entornos reales de trabajo 💻.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/excelinterm.jpg",
+      "profile_student": "🔑 ¡Perfecto! Saber *EXCEL INTERM* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "📘 Buenísimo, *EXCEL INTERM* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Excel Intermedio"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 420.0,
+        "precio_lista_est": 400.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 189.0,
+          "discount": 55.0,
+          "ahorro": 231.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 231.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 180.0,
+          "discount": 55.0,
+          "ahorro": 220.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 220.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 114.0,
+        "precio_lista_est": 109.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 51.3,
+          "discount": 55.0,
+          "ahorro": 62.7
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 62.7,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 49.05,
+          "discount": 55.0,
+          "ahorro": 59.95
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 59.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CP-11": {
+    "program": {
+      "program_id": 9,
+      "program_name": "SAP S/4 HANA IN: SAP INTEGRAL (MM+PP+SD+FI) PRESENCIAL",
+      "version_code": "SA-CP-11",
+      "brochure_url": "pdfs/BROCHURE SAP S4 HANA IN.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": "images/sapinprese.jpg",
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "Presencial",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_in_person",
+      "synonyms": [
+        "SAP HANA Integral presencial",
+        "SAP HANA Integral | Presencial",
+        "SAP HANA Integral - Presencial"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 1180.0,
+        "precio_lista_est": 1050.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 531.0,
+          "discount": 55.0,
+          "ahorro": 649.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 649.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 472.5,
+          "discount": 55.0,
+          "ahorro": 577.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 577.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 319.0,
+        "precio_lista_est": 284.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 143.55,
+          "discount": 55.0,
+          "ahorro": 175.45
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 175.45,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 127.8,
+          "discount": 55.0,
+          "ahorro": 156.2
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 156.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-06": {
+    "program": {
+      "program_id": 1,
+      "program_name": "SAP S/4 HANA MM: LOGÍSTICA Y MATERIALES",
+      "version_code": "SA-CZ-06",
+      "brochure_url": "pdfs/BROCHURE SAP HANA MM MODULO LOGISTICO.pdf",
+      "benefits": "🔵 *Utilizarán SAP HANA* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 12 meses de Licencia SAP para practicar\n👉🏼 Contarás con Soporte técnico\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-mm-45",
+      "presentation": "La gestión de materiales evoluciona con SAP HANA MM 🌐\nDomina procesos de compras, inventarios y logística con un enfoque práctico y aplicable al día a día empresarial.\nAquí encuentras la info completa 👇🏻",
+      "presentation_url": "images/sappm.jpg",
+      "profile_student": "¡Perfecto! 🔑 Conocer SAP te dará ventaja frente a otros postulantes y será clave para prácticas en logística 📝.",
+      "profile_professional": "Buenísimo 💼, SAP es altamente valorado en empresas grandes 🌐. Dominar HANA MM abrirá más oportunidades 🚀.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Sap Hana MM",
+        "SAP S/4 HANA MM",
+        "Curso SAP MM"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 950.0,
+        "precio_lista_est": 820.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 427.5,
+          "discount": 55.0,
+          "ahorro": 522.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 522.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 257.0,
+        "precio_lista_est": 222.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 115.65,
+          "discount": 55.0,
+          "ahorro": 141.35
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 141.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "FI-CZ-03": {
+    "program": {
+      "program_id": 76,
+      "program_name": "COSTOS Y PRESUPUESTOS",
+      "version_code": "FI-CZ-03",
+      "brochure_url": "pdfs/BROCHURE COSTOS Y PRESUPUESTOS.pdf",
+      "benefits": "🔵 *Utilizarán Excel Financiero* 👩🏻‍💻\n👉🏼 ¡Te regalamos el Curso Online!\n👉🏼 Incluye plantillas y formatos\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/costos-presupuestos-465",
+      "presentation": "Los líderes gestionan recursos con precisión y visión 📊\nCon Costos y Presupuestos aprenderás a planificar y controlar gastos de manera práctica 💼.\nAquí te comparto la info 👇🏻",
+      "presentation_url": "images/costypre.jpg",
+      "profile_student": "🚀 ¡Genial! Conocer *Costos y Presupuestos* te dará ventaja en prácticas de áreas administrativas.",
+      "profile_professional": "💼 Buenísimo, *Costos y Presupuestos* es clave en empresas y muy requerido por empleadores.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Costos y Presupuestos",
+        "programa de Costos"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 730.0,
+        "precio_lista_est": 680.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 328.5,
+          "discount": 55.0,
+          "ahorro": 401.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 401.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 306.0,
+          "discount": 55.0,
+          "ahorro": 374.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 374.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 198.0,
+        "precio_lista_est": 184.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 89.1,
+          "discount": 55.0,
+          "ahorro": 108.9
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 108.9,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 82.8,
+          "discount": 55.0,
+          "ahorro": 101.2
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 101.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-03": {
+    "program": {
+      "program_id": 27,
+      "program_name": "POWER BI",
+      "version_code": "BI-CZ-03",
+      "brochure_url": "pdfs/BROCHURE POWER BI.pdf",
+      "benefits": "🔵  *Utilizarán Power BI Desktop* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 Manual de Lenguaje DAX en Power BI\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/power-bi-46",
+      "presentation": "*El lenguaje de las empresas hoy son los datos* 🚀 \nEn pocas semanas aprenderás a usar Power BI de forma práctica, aplicable y con casos reales de negocio🧳\nAhora te adjunto la información a detalle 👇🏻",
+      "presentation_url": "images/powerbi.jpg",
+      "profile_student": "¡Perfecto!, Power BI es muy valorado por las empresas y te hará destacar al postular a prácticas🧳",
+      "profile_professional": "Buenísimo, aprender Power BI te dará un plus en tu CV y más oportunidades laborales.🧳",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Power BI"
+      ],
+      "editions": [
+        {
+          "start_date": "04/12/2025",
+          "end_date": "16/12/2025",
+          "sessions": 6,
+          "instructor_name": "José Botonero",
+          "schedule": "Viernes y Sábado 3PM - 7PM"
+        },
+        {
+          "start_date": "19/12/2025",
+          "end_date": "23/01/2026",
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": "Viernes 3PM - 6PM"
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 840.0,
+        "precio_lista_est": 750.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 378.0,
+          "discount": 55.0,
+          "ahorro": 462.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 462.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 337.5,
+          "discount": 55.0,
+          "ahorro": 412.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 412.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 228.0,
+        "precio_lista_est": 203.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 102.6,
+          "discount": 55.0,
+          "ahorro": 125.4
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 125.4,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 91.35,
+          "discount": 55.0,
+          "ahorro": 111.65
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 111.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CZ-08": {
+    "program": {
+      "program_id": 60,
+      "program_name": "POWER APPS Y POWER AUTOMATE",
+      "version_code": "PC-CZ-08",
+      "brochure_url": "pdfs/BROCHURE POWER APPS & AUTOMATE.pdf",
+      "benefits": "🔵 *¡Te brindaremos LICENCIAS durante el curso!*\n👉🏼 Microsoft Power Apps ⚡\n👉🏼 Microsoft Power Automate ⚡\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/power-apps-automate-avanzado-1112",
+      "presentation": "El futuro de los negocios es la automatización sin código 💡\nCon Power Apps Avanzado diseñarás aplicaciones prácticas para optimizar procesos reales 📊.\nAquí te comparto la información 👇🏻",
+      "presentation_url": "images/powerapp.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con Power Apps y Automatización destacarás en prácticas en áreas de innovación.",
+      "profile_professional": "💼 Buenísimo, Power Apps y Automatización es muy demandado en empresas que buscan eficiencia.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Power Apps y Power Automate",
+        "Curso Power Apps y Power Automate"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 700.0,
+        "precio_lista_est": 650.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 315.0,
+          "discount": 55.0,
+          "ahorro": 385.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 385.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 292.5,
+          "discount": 55.0,
+          "ahorro": 357.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 357.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 190.0,
+        "precio_lista_est": 176.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 85.5,
+          "discount": 55.0,
+          "ahorro": 104.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 104.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 79.2,
+          "discount": 55.0,
+          "ahorro": 96.8
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 96.8,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CZ-14": {
+    "program": {
+      "program_id": 63,
+      "program_name": "LEAN SIX SIGMA YELLOW BELT",
+      "version_code": "PC-CZ-14",
+      "brochure_url": "pdfs/BROCHURE LEAN SIX SIGMA YELLOW BELT.pdf",
+      "benefits": "🔵  *Utilizarán Minitab* 👩🏻‍💻\n👉🏻 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/lean-six-sigma-yellow-belt-119",
+      "presentation": "El primer paso hacia la excelencia es Lean Six Sigma Yellow Belt 🚀\nDominarás las bases de mejora continua y herramientas clave para procesos más eficientes 📊.\nAquí te comparto la información 👇🏻",
+      "presentation_url": "images/leansix.jpg",
+      "profile_student": "💼 ¡Perfecto! Saber *LEAN SIX SIGMA YELLOW* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "📈 Buenísimo, *LEAN SIX SIGMA YELLOW* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Lean Six Sigma Yellow Belt"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 820.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 222.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-18": {
+    "program": {
+      "program_id": 37,
+      "program_name": "DATABRICKS",
+      "version_code": "BI-CZ-18",
+      "brochure_url": "pdfs/BROCHURE DATABRICKS.pdf",
+      "benefits": "🔹 Utilizarán Azure Cloud 👩🏻‍💻\n👉🏼 Te guiamos en clases a crear tu Cuenta \n\n🚨 Por favor, revisa el BROCHURE 👇🏻\nAqui encontrarás la información completa del programa: Temario (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/databricks-analisis-de-datos-1231",
+      "presentation": "El lenguaje de los líderes de datos hoy es Big Data y Machine Learning 🤖\nCon Databricks aprenderás a procesar grandes volúmenes de información y aplicar análisis reales 🚀.\nAquí tienes la info a detalle 👇🏻",
+      "presentation_url": "images/databri.jpg",
+      "profile_student": "🏆 ¡Perfecto! Saber *DATABRICKS* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "🔑 Buenísimo, *DATABRICKS* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Data Bricks",
+        "Databricks"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 750.0,
+        "precio_lista_est": 700.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 337.5,
+          "discount": 55.0,
+          "ahorro": 412.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 412.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 315.0,
+          "discount": 55.0,
+          "ahorro": 385.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 385.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 203.0,
+        "precio_lista_est": 190.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 91.35,
+          "discount": 55.0,
+          "ahorro": 111.65
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 111.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 85.5,
+          "discount": 55.0,
+          "ahorro": 104.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 104.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-04": {
+    "program": {
+      "program_id": 28,
+      "program_name": "POWER BI AVANZADO - DAX",
+      "version_code": "BI-CZ-04",
+      "brochure_url": "pdfs/BROCHURE POWER BI AVANZADO.pdf",
+      "benefits": "🔵 *Utilizarán Power BI Desktop y Power BI Pro* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 ¡Además Manual de Lenguaje DAX en Power BI!\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/power-bi-avanzado-90",
+      "presentation": "El poder está en la data, pero más en cómo la interpretas 🚀\nCon Power BI Avanzado llevarás tus reportes y dashboards a un nivel profesional, con análisis que generan impacto en el negocio.\nAquí la info detallada 👇🏻",
+      "presentation_url": "images/powerbiavanz.jpg",
+      "profile_student": "¡Perfecto! 🔑 Saber Power BI te dará ventaja frente a otros postulantes para prácticas en análisis de datos 💻.",
+      "profile_professional": "Buenísimo 💼, Power BI es altamente demandado 📊. Dominarlo abrirá más oportunidades laborales 🚀.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Power BI Avanzado"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 830.0,
+        "precio_lista_est": 740.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 373.5,
+          "discount": 55.0,
+          "ahorro": 456.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 456.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 333.0,
+          "discount": 55.0,
+          "ahorro": 407.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 407.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 225.0,
+        "precio_lista_est": 200.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 101.25,
+          "discount": 55.0,
+          "ahorro": 123.75
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 123.75,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 90.0,
+          "discount": 55.0,
+          "ahorro": 110.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 110.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PY-CZ-08": {
+    "program": {
+      "program_id": 72,
+      "program_name": "PMO: GESTIÓN DE PORTAFOLIO Y OFICINA DE PROYECTOS",
+      "version_code": "PY-CZ-08",
+      "brochure_url": "pdfs/BROCHURE PMO GESTIÓN DE PORTAFOLIO.pdf",
+      "benefits": "🔹 Utilizarán Excel 👩🏻‍💻\n\n🚨 Por favor, revisa el BROCHURE 👇🏻\nAqui encontrarás la información completa del programa: Temario (malla curricular) y todos los BENEFICIOS 📚\n\n👉🏼 Te comparto un Modelo de Certificado que elevará tu perfil profesional ",
+      "link": "https://we-educacion.com/slides/pmo-gestion-de-portafolio-y-oficina-de-proyectos-1213",
+      "presentation": "El éxito en proyectos grandes nace de una Oficina de Proyectos sólida 📌\nCon PMO aprenderás a estandarizar, supervisar y optimizar la gestión de proyectos en tu organización 🚀.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/pmo.jpg",
+      "profile_student": "🚀 ¡Perfecto! Manejar PMO será un plus en postulaciones a prácticas en proyectos.",
+      "profile_professional": "💼 Buenísimo, PMO es clave para acceder a posiciones de gestión en grandes compañías.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Curso PMO",
+        "PMO"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 710.0,
+        "precio_lista_est": 610.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 274.5,
+          "discount": 55.0,
+          "ahorro": 335.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 335.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 192.0,
+        "precio_lista_est": 165.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 74.25,
+          "discount": 55.0,
+          "ahorro": 90.75
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 90.75,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CP-03": {
+    "program": {
+      "program_id": 29,
+      "program_name": "POWER BI PRESENCIAL",
+      "version_code": "BI-CP-03",
+      "brochure_url": "pdfs/BROCHURE POWER BI PRESENCIAL.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": "images/powerbipres.jpg",
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "Presencial",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_in_person",
+      "synonyms": [
+        "Power Bi Presencial",
+        "Power BI | Presencial"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 970.0,
+        "precio_lista_est": 890.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 436.5,
+          "discount": 55.0,
+          "ahorro": 533.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 533.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 400.5,
+          "discount": 55.0,
+          "ahorro": 489.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 489.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 263.0,
+        "precio_lista_est": 241.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 118.35,
+          "discount": 55.0,
+          "ahorro": 144.65
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 144.65,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 108.45,
+          "discount": 55.0,
+          "ahorro": 132.55
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 132.55,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-08": {
+    "program": {
+      "program_id": 3,
+      "program_name": "SAP S/4 HANA EWM: LOGÍSTICA Y ALMACENES",
+      "version_code": "SA-CZ-08",
+      "brochure_url": "pdfs/BROCHURE SAP HANA EWM LOGISTICA Y ALMACENES.pdf",
+      "benefits": "🔵 *Utilizarán SAP HANA* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 12 meses de Licencia SAP para practicar\n👉🏼 Contarás con Soporte técnico\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-ewm-361",
+      "presentation": "La logística moderna se gestiona con SAP HANA EWM 🚛\nAprenderás a optimizar almacenes, distribución e inventarios en entornos reales 🌐.\nAquí te comparto la info 👇🏻",
+      "presentation_url": "images/sapewm.jpg",
+      "profile_student": "🚀 ¡Perfecto! Conocer SAP EWM te dará ventaja en prácticas de logística.",
+      "profile_professional": "💼 Buenísimo, SAP EWM es muy valorado en empresas de logística y distribución.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Sap Hana EWM",
+        "SAP S/4 HANA EWM"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 850.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 382.5,
+          "discount": 55.0,
+          "ahorro": 467.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 467.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 230.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 103.5,
+          "discount": 55.0,
+          "ahorro": 126.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 126.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CZ-06": {
+    "program": {
+      "program_id": 61,
+      "program_name": "POWER APPS Y POWER AUTOMATE AVANZADO",
+      "version_code": "PC-CZ-06",
+      "brochure_url": "pdfs/BROCHURE POWER APPS & AUTOMATE AVANZADO.pdf",
+      "benefits": "🔵 *¡Te brindaremos LICENCIAS durante el curso!*\n👉🏼 Microsoft Power Apps ⚡\n👉🏼 Microsoft Power Automate ⚡\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/power-apps-automate-1073",
+      "presentation": "Los líderes modernos impulsan la eficiencia con automatización inteligente 🤖\nCon este programa dominarás Power Apps y Power Automate para transformar procesos empresariales 🚀.\nAquí la info completa 👇🏻",
+      "presentation_url": "images/powerappavanz.jpg",
+      "profile_student": "🚀 ¡Perfecto! Saber Power Apps Avanzado te dará ventaja frente a otros en prácticas de TI.",
+      "profile_professional": "💼 Buenísimo, Power Apps Avanzado es muy buscado en empresas que digitalizan operaciones.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "power avanz",
+        "power apps avanzado",
+        "Power Apps y Power Automate Avanzado"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 700.0,
+        "precio_lista_est": 650.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 315.0,
+          "discount": 55.0,
+          "ahorro": 385.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 385.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 292.5,
+          "discount": 55.0,
+          "ahorro": 357.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 357.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 190.0,
+        "precio_lista_est": 176.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 85.5,
+          "discount": 55.0,
+          "ahorro": 104.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 104.5,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 79.2,
+          "discount": 55.0,
+          "ahorro": 96.8
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 96.8,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CZ-13": {
+    "program": {
+      "program_id": 33,
+      "program_name": "PYTHON AVANZADO: MACHINE LEARNING",
+      "version_code": "BI-CZ-13",
+      "brochure_url": "pdfs/BROCHURE PYTHON AVANZADO MACHINE LEARNING.pdf",
+      "benefits": "🔵 *Utilizarán Python* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/python-avanzado-machine-learning-275",
+      "presentation": "El futuro se escribe en código, y Python Avanzado es la clave 🔑\nAprende a optimizar procesos, manejar datos complejos y aplicar técnicas prácticas en proyectos reales.\nTe dejo la información a detalle 👇🏻",
+      "presentation_url": "images/pythonavanz.jpg",
+      "profile_student": "¡Perfecto! 🔑 Saber Python Avanzado te dará ventaja frente a otros postulantes, ideal para prácticas en áreas de datos 📊.",
+      "profile_professional": "Buenísimo 💼, Python es de las competencias más buscadas 🌍. Dominarlo aumentará tus oportunidades 🚀.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Pyhton Avanzado: Machine Learning"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 740.0,
+        "precio_lista_est": 660.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 333.0,
+          "discount": 55.0,
+          "ahorro": 407.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 407.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 297.0,
+          "discount": 55.0,
+          "ahorro": 363.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 363.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 200.0,
+        "precio_lista_est": 179.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 90.0,
+          "discount": 55.0,
+          "ahorro": 110.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 110.0,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 80.55,
+          "discount": 55.0,
+          "ahorro": 98.45
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 98.45,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "BI-CP-04": {
+    "program": {
+      "program_id": 35,
+      "program_name": "SQL SERVER FOR ANALYTICS PRESENCIAL",
+      "version_code": "BI-CP-04",
+      "brochure_url": "pdfs/BROCHURE SQL PRESENCIAL.pdf",
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": "images/sqlprese.jpg",
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "Presencial",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_in_person",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 880.0,
+        "precio_lista_est": 800.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 396.0,
+          "discount": 55.0,
+          "ahorro": 484.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 484.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 360.0,
+          "discount": 55.0,
+          "ahorro": 440.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 440.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 238.0,
+        "precio_lista_est": 217.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 107.1,
+          "discount": 55.0,
+          "ahorro": 130.9
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 130.9,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 97.65,
+          "discount": 55.0,
+          "ahorro": 119.35
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 119.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PC-CZ-01": {
+    "program": {
+      "program_id": 55,
+      "program_name": "GESTIÓN DE PROCESOS",
+      "version_code": "PC-CZ-01",
+      "brochure_url": "pdfs/BROCHURE GESTION DE PROCESOS.pdf",
+      "benefits": "🔵 *Utilizarán Visio, Bizagi, Minitab y UiPath* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/gestion-de-procesos-188",
+      "presentation": "El lenguaje de los líderes de hoy es la eficiencia operativa ⚙️\nCon Gestión de Procesos aprenderás a optimizar y rediseñar flujos de trabajo aplicados a casos reales 💼.\nAquí te comparto la información 👇🏻",
+      "presentation_url": "images/gestprocesos.jpg",
+      "profile_student": "🔑 ¡Perfecto! Saber *GEST PROCESOS* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "✨ Buenísimo, *GEST PROCESOS* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "Gestión de Procesos"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 820.0,
+        "precio_lista_est": 710.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 319.5,
+          "discount": 55.0,
+          "ahorro": 390.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 390.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 222.0,
+        "precio_lista_est": 192.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 86.4,
+          "discount": 55.0,
+          "ahorro": 105.6
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 105.6,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "SA-CZ-07": {
+    "program": {
+      "program_id": 2,
+      "program_name": "SAP S/4 HANA IN: SAP INTEGRAL (MM+PP+SD+FI)",
+      "version_code": "SA-CZ-07",
+      "brochure_url": "pdfs/BROCHURE SAP S4 HANA IN.pdf",
+      "benefits": "🔵 *Utilizarán SAP HANA* 👩🏻‍💻\n👉🏼 Incluye tutorial y manual de instalación\n👉🏼 12 meses de Licencia SAP para practicar 🌟\n👉🏼 Contarás con Soporte técnico\n💻 _*Importante*: Para la instalación se necesita una Laptop *Windows*_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/sap-s-4-hana-in-mm-fi-pp-sd-51",
+      "presentation": "La producción eficiente habla con SAP HANA IN ⚙️\nCon este programa aprenderás a planificar, controlar y ejecutar procesos de manufactura en SAP 💼.\nAquí te comparto la info 👇🏻",
+      "presentation_url": "images/sapin.jpg",
+      "profile_student": "🚀 ¡Perfecto! Con SAP IN tendrás ventaja en prácticas de gestión de operaciones.",
+      "profile_professional": "💼 Buenísimo, SAP IN es muy requerido en empresas de manufactura y logística.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "SAP HANA Integral",
+        "SAP HANA IN",
+        "SAP S/4 HANA IN: (MM FI PP SD)"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 6,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 950.0,
+        "precio_lista_est": 820.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 427.5,
+          "discount": 55.0,
+          "ahorro": 522.5
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 522.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 369.0,
+          "discount": 55.0,
+          "ahorro": 451.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 451.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 257.0,
+        "precio_lista_est": 222.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 115.65,
+          "discount": 55.0,
+          "ahorro": 141.35
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 141.35,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 99.9,
+          "discount": 55.0,
+          "ahorro": 122.1
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 122.1,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "MEMB-04": {
+    "program": {
+      "program_id": 170,
+      "program_name": "MEMBRESIA PLATINIUM",
+      "version_code": "MEMB-04",
+      "brochure_url": null,
+      "benefits": null,
+      "link": "12312ASSAFSAFSA",
+      "presentation": null,
+      "presentation_url": null,
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Membresía",
+      "modality_program": "Online",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_online",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 0,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 3200.0,
+        "precio_lista_est": 3200.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 1440.0,
+          "discount": 55.0,
+          "ahorro": 1760.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 1760.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 1440.0,
+          "discount": 55.0,
+          "ahorro": 1760.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 1760.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 864.0,
+        "precio_lista_est": 864.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 388.8,
+          "discount": 55.0,
+          "ahorro": 475.2
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 475.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 388.8,
+          "discount": 55.0,
+          "ahorro": 475.2
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 475.2,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "PY-CZ-05": {
+    "program": {
+      "program_id": 70,
+      "program_name": "GESTIÓN ÁGIL DE PROYECTOS",
+      "version_code": "PY-CZ-05",
+      "brochure_url": "pdfs/BROCHURE GESTIÓN ÁGIL DE PROYECTOS.pdf",
+      "benefits": "🔵 *¡Certificados Adicionales!* ⭐\n👉🏻 Certificado *Scrum Fundamentals*\n👉🏻 Certificado *Scrum Master* tiene la inversión de *$50* ~(Normal $150)~\n_Incluye material de práctica y 2 intentos del examen_\n\n🚨 *Por favor, revisa el BROCHURE* 👇🏻\nAqui encontrarás la información completa del programa, el TEMARIO (malla curricular) y todos los BENEFICIOS 📚",
+      "link": "https://we-educacion.com/slides/gestion-agil-de-proyectos-515",
+      "presentation": "El lenguaje de los equipos de alto rendimiento es la agilidad 🚀\nCon Gestión Ágil de Proyectos dominarás metodologías como SCRUM y Kanban aplicadas a negocios reales 💼.\nAquí tienes la info 👇🏻",
+      "presentation_url": "images/gestagil.jpg",
+      "profile_student": "🔑 ¡Perfecto! Saber *GEST. ÁGIL PROYECT* te dará ventaja frente a otros postulantes para conseguir prácticas.",
+      "profile_professional": "📈 Buenísimo, *GEST. ÁGIL PROYECT* es de las competencias más pedidas por las empresas y aumentará tus oportunidades laborales.",
+      "example_certification_url": null,
+      "type_program": "Curso",
+      "modality_program": "En Vivo",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_live",
+      "synonyms": [
+        "*Gestión Ágil de Proyectos*",
+        "de Gestión ágil de proyectos"
+      ],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 5,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 640.0,
+        "precio_lista_est": 550.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 288.0,
+          "discount": 55.0,
+          "ahorro": 352.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 352.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 247.5,
+          "discount": 55.0,
+          "ahorro": 302.5
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 302.5,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 173.0,
+        "precio_lista_est": 149.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 77.85,
+          "discount": 55.0,
+          "ahorro": 95.15
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 95.15,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 67.05,
+          "discount": 55.0,
+          "ahorro": 81.95
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 81.95,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  },
+  "MEMB-02": {
+    "program": {
+      "program_id": 168,
+      "program_name": "MEMBRESIA PLUS",
+      "version_code": "MEMB-02",
+      "brochure_url": null,
+      "benefits": null,
+      "link": null,
+      "presentation": null,
+      "presentation_url": null,
+      "profile_student": null,
+      "profile_professional": null,
+      "example_certification_url": null,
+      "type_program": "Membresía",
+      "modality_program": "Online",
+      "sillabus_url": null,
+      "modality_alias": "we_modality_online",
+      "synonyms": [],
+      "editions": [
+        {
+          "start_date": null,
+          "end_date": null,
+          "sessions": 0,
+          "instructor_name": " ",
+          "schedule": " "
+        }
+      ]
+    },
+    "pricing": {
+      "PEN": {
+        "precio_lista_pro": 500.0,
+        "precio_lista_est": 500.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 225.0,
+          "discount": 55.0,
+          "ahorro": 275.0
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 275.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 225.0,
+          "discount": 55.0,
+          "ahorro": 275.0
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 275.0,
+          "discount": 45.0,
+          "precio_reserva": 100.0
+        }
+      },
+      "USD": {
+        "precio_lista_pro": 135.0,
+        "precio_lista_est": 135.0,
+        "opcion_contado_pro": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 60.75,
+          "discount": 55.0,
+          "ahorro": 74.25
+        },
+        "opcion_cuotas_pro": {
+          "label": "",
+          "precio_final": 74.25,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        },
+        "opcion_contado_est": {
+          "label": "Ahorro máximo😉",
+          "precio_final": 60.75,
+          "discount": 55.0,
+          "ahorro": 74.25
+        },
+        "opcion_cuotas_est": {
+          "label": "",
+          "precio_final": 74.25,
+          "discount": 45.0,
+          "precio_reserva": 110.0
+        }
+      }
+    }
+  }
+}
